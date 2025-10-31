@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tìm kiếm sản phẩm điện thoại thông minh theo từ khóa."
+    />
+    <meta
+      name="keywords"
+      content="tìm kiếm sản phẩm, điện thoại thông minh, smartphone"
+    />
+    <meta name="author" content="Tên Bạn" />
+    <title>Tìm kiếm sản phẩm</title>
+    <link rel="stylesheet" href="script.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="products.html">Sản phẩm</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Kết quả tìm kiếm</h1>
+      <div id="search-results">
+        <!-- Kết quả tìm kiếm sẽ được hiển thị ở đây -->
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2025 Website Điện Thoại Thông Minh - Mọi quyền lợi được bảo lưu
+      </p>
+    </footer>
+
+    <script>
+      // Danh sách sản phẩm (dữ liệu tĩnh, có thể lấy từ backend nếu cần)
+      const products = [
+        {
+          name: "Điện thoại OPPO Reno11 Pro",
+          img: "image/a3.jpg",
+          link: "xemchitiet(2).html",
+          desc: "OPPO Reno11 Pro 5G 12GB/512GB",
+        },
+        {
+          name: "iPhone 16 Pro Max",
+          img: "image/a12.jpg",
+          link: "xemchitiet(6).html",
+          desc: "iPhone 16 Pro Max 64GB",
+        },
+        {
+          name: "Samsung Galaxy Z Fold6",
+          img: "image/a15.jpg",
+          link: "xemchitiet(5).html",
+          desc: "Samsung Galaxy Z Fold6 5G 12GB/256GB",
+        },
+        {
+          name: "Điện thoại Redmi Pro",
+          img: "image/a11.jpg",
+          link: "products.html",
+          desc: "Redmi Pro",
+        },
+        {
+          name: "Vivo Y28",
+          img: "image/a5.jpg",
+          link: "products.html",
+          desc: "Vivo Y28 8GB/128GB",
+        },
+      ];
+
+      // Lấy từ khóa tìm kiếm từ URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const keyword = urlParams.get("keyword")?.toLowerCase() || "";
+
+      // Tìm kiếm sản phẩm phù hợp
+      const filteredProducts = products.filter(
+        (product) =>
+          product.name.toLowerCase().includes(keyword) ||
+          product.desc.toLowerCase().includes(keyword)
+      );
+
+      // Hiển thị kết quả
+      const resultsContainer = document.getElementById("search-results");
+      if (filteredProducts.length > 0) {
+        filteredProducts.forEach((product) => {
+          resultsContainer.innerHTML += `
+                    <article class="product">
+                        <h3>${product.name}</h3>
+                        <img src="${product.img}" alt="${product.name}" />
+                        <p>${product.desc}</p>
+                        <a href="${product.link}" class="button">Xem chi tiết</a>
+                    </article>
+                `;
+        });
+      } else {
+        resultsContainer.innerHTML =
+          "<p>Không tìm thấy sản phẩm nào phù hợp với từ khóa của bạn.</p>";
+      }
+    </script>
+  </body>
+</html>

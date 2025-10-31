@@ -1,0 +1,917 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #d93386;
+}
+
+header {
+    background-color: #00b336;
+    color: white;
+    padding: 10px 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #00ff33;
+}
+
+main {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#home {
+    text-align: center;
+    background: linear-gradient(to right, #00b38f, #d346ca);
+    color: white;
+    padding: 50px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#home .cta-button {
+    display: inline-block;
+    background: #ffd700;
+    color: #b30057;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+#home .cta-button:hover {
+    background: #ff00ea;
+}
+
+#product-highlights {
+    margin-bottom: 20px;
+}
+
+.product {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px 0;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin-top: 0;
+    color: #b3008c;
+}
+
+.product .button {
+    display: inline-block;
+    background: #00b3ad;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.product .button:hover {
+    background: #00857a;
+}
+
+/* Blog */
+#blog {
+    margin-bottom: 20px;
+}
+
+.blog-post {
+    margin-bottom: 20px;
+}
+
+.blog-post h3 a {
+    color: #00a7b3;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.blog-post h3 a:hover {
+    color: #ffcc00;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #00b3b0;
+    color: white;
+    margin-top: 20px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #00b395;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #540085;
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px; 
+    margin: 20px auto;
+    max-width: 1200px; 
+}
+
+
+.product {
+    flex: 1 1 calc(25% - 20px); 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+    background-color: #fff;
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.product p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.product .button {
+    display: inline-block;
+    background-color: #b3009b;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.product .button:hover {
+    background-color: #007c80;
+}
+
+.cta-button {
+    display: block;
+    text-align: center;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 20px auto 0;
+    max-width: 200px;
+}
+
+.cta-button:hover {
+    background-color: #511e7e;
+}
+
+@media (max-width: 768px) {
+    .product {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .product {
+        flex: 1 1 100%; 
+    }
+}
+
+.product-container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: space-between; 
+}
+
+.product {
+    flex: 1 1 calc(33.333% - 20px); 
+    max-width: calc(33.333% - 20px);
+    box-sizing: border-box; 
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .product {
+        flex: 1 1 calc(50% - 20px); 
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .product {
+        flex: 1 1 100%; 
+        max-width: 100%;
+    }
+}
+/* Cấu hình chung */
+.product-container, .ads-section {
+    margin: 20px;
+    text-align: center;
+}
+
+.product-list, .ads {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product, .ad {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    width: 250px; 
+    text-align: center;
+    background-color: #f9f9f9;
+    transition: transform 0.3s ease;
+    margin-bottom: 20px; 
+}
+
+.product img, .ad img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.product:hover, .ad:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+/* Định dạng tiêu đề */
+h1, h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+body {
+    background-color: #f4f4f4; 
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50; 
+    color: white; 
+    padding: 20px 0;
+}
+
+header nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white; 
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header nav ul li a:hover {
+    color: #1abc9c; 
+}
+
+main {
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Blog list */
+.blog-list {
+    background-color: white; 
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+.blog-post {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.blog-post h2 {
+    color: #3498db;
+}
+
+.blog-post .post-date {
+    color: #7f8c8d; 
+}
+
+.blog-post .btn-read-more {
+    color: #e74c3c; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.blog-post .btn-read-more:hover {
+    color: #c0392b;
+}
+
+.popular-posts h2 {
+    color: #2c3e50; 
+}
+
+.popular-posts ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.popular-posts ul li {
+    margin: 10px 0;
+}
+
+.popular-posts ul li a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.popular-posts ul li a:hover {
+    color: #2980b9;
+}
+
+/* Footer */
+footer {
+    background-color: #34495e; 
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+footer a {
+    color: white; 
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #1abc9c; 
+}
+
+.blog-extra h2 {
+    color: #2c3e50; 
+}
+
+.extra-post h3 a {
+    color: #3498db; 
+}
+
+.extra-post h3 a:hover {
+    color: #2980b9; 
+}
+/* Reset một số thuộc tính mặc định */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.contact-section {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contact-section h1 {
+    text-align: center;
+    color: #333;
+}
+
+.contact-section p {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #555;
+}
+
+form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+form .form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+form .form-group input,
+form .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    color: #333;
+}
+
+form .form-group input:focus,
+form .form-group textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+form button.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+.contact-info {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+}
+
+.contact-info h2 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    color: #555;
+    margin: 0.5rem 0;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #007bff;
+    color: white;
+    margin-top: 2rem;
+}
+.specification-item {
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333;
+}
+
+.box-specifi {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.box-specifi h3 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+.specification-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.specification-table thead th {
+    background-color: #f5f5f5;
+    color: #444;
+    font-weight: bold;
+    padding: 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+.specification-table tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    word-wrap: break-word;
+}
+
+.specification-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.specification-table tbody td:first-child {
+    font-weight: bold;
+    color: #555;
+    width: 40%;
+}
+
+.specification-table a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.specification-table a:hover {
+    text-decoration: underline;
+}
+
+.text-specifi {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.text-specifi li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+
+.text-specifi li:last-child {
+    border-bottom: none;
+}
+
+.text-specifi aside {
+    width: 48%;
+    word-wrap: break-word;
+}
+
+.tzLink {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.tzLink:hover {
+    text-decoration: underline;
+}
+
+.circle {
+    display: inline-block;
+    background-color: #f5f5f5;
+    color: #444;
+    padding: 2px 6px;
+    border-radius: 12px;
+    font-size: 12px;
+    margin: 2px 4px;
+}
+/* Định dạng phần banner */
+.banner {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+/* Định dạng hình ảnh */
+.banner-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Định dạng tiêu đề */
+.banner h1 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Định dạng đoạn văn */
+.banner p {
+    font-size: 1.2em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Nút kêu gọi hành động */
+.cta-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #0056b3;
+}
+.ad-banner {
+    width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+.banner-images {
+    display: flex;
+    justify-content: space-between; /* Điều chỉnh khoảng cách giữa các ảnh */
+    gap: 10px; /* Thêm khoảng cách giữa các ảnh */
+}
+
+.header-banner {
+    width: 48%; /* Đảm bảo mỗi ảnh chiếm khoảng 50% chiều rộng của phần chứa */
+    height: auto; /* Giữ tỷ lệ khung hình của ảnh */
+}
+/* Căn đều ảnh trong div */
+.banner-images {
+    display: flex; /* Dùng Flexbox để căn chỉnh ảnh nằm ngang */
+    justify-content: space-between; /* Căn đều khoảng cách giữa các ảnh */
+    align-items: center; /* Căn giữa các ảnh theo chiều dọc */
+    gap: 10px; /* Khoảng cách giữa các ảnh, có thể tùy chỉnh */
+}
+
+.header-banner {
+    max-width: 100%; /* Đảm bảo ảnh không bị kéo dài quá kích thước của div */
+    height: auto; /* Giữ tỷ lệ ảnh */
+}
+.back-to-home {
+    text-align: center; /* Căn giữa liên kết */
+    margin-top: 20px; /* Thêm khoảng cách trên */
+}
+
+.back-to-home a {
+    display: inline-block; /* Để liên kết trông như một nút */
+    padding: 10px 20px; /* Khoảng cách bên trong nút */
+    border: 2px solid #007BFF; /* Đường viền màu xanh dương */
+    border-radius: 8px; /* Bo góc cho khung */
+    color: #007BFF; /* Màu chữ */
+    text-decoration: none; /* Loại bỏ gạch chân */
+    font-size: 16px; /* Kích thước chữ */
+    font-weight: bold; /* Chữ đậm */
+    background-color: #f9f9f9; /* Màu nền nhạt */
+    transition: all 0.3s ease; /* Hiệu ứng chuyển đổi mượt mà */
+}
+
+.back-to-home a:hover {
+    background-color: #ff00b3; /* Màu nền khi di chuột */
+    color: #ffffff; /* Màu chữ khi di chuột */
+    border-color: #b3007d; /* Đổi màu viền khi di chuột */
+}
+.dynamic-text {
+    display: flex; /* Hiển thị các từ thành hàng ngang */
+    flex-wrap: wrap; /* Đưa từ xuống dòng nếu không đủ chỗ */
+    justify-content: center; /* Căn giữa các từ */
+    font-size: 24px; /* Kích thước chữ */
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.dynamic-text span {
+    margin: 5px; /* Khoảng cách giữa các từ */
+    cursor: pointer; /* Thay đổi con trỏ khi di chuột */
+    transition: transform 0.3s ease, color 0.3s ease; /* Hiệu ứng chuyển đổi */
+}
+
+.dynamic-text span:hover {
+    transform: translateY(-10px); /* Nhảy lên khi di chuột */
+    color: #ff00a6; /* Đổi màu chữ khi di chuột */
+}
+.customer-reviews {
+    background-color: #f9f9f9; /* Màu nền nhẹ nhàng */
+    padding: 20px;
+    border-radius: 10px; /* Bo góc mềm mại */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Tạo bóng */
+    margin-top: 20px;
+}
+
+.customer-reviews h2 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.review {
+    margin-bottom: 15px;
+    border-left: 4px solid #ea00ff; /* Dấu nhấn bên trái */
+    padding-left: 15px;
+    font-style: italic;
+}
+
+.review p:first-child {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.review p:last-child {
+    text-align: right;
+    font-size: 16px;
+    color: #777;
+}
+.customer-reviews h2 {
+    text-align: center; /* Canh giữa */
+    color: #333; /* Màu chữ */
+    margin-bottom: 20px; /* Khoảng cách dưới */
+    font-size: 28px; /* Kích thước chữ */
+    border: 2px solid #4CAF50; /* Khung màu xanh lá */
+    padding: 10px; /* Khoảng cách giữa chữ và khung */
+    border-radius: 8px; /* Bo tròn góc */
+    display: inline-block; /* Giúp khung vừa với nội dung */
+    background-color: #f9f9f9; /* Màu nền nhạt */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Bóng khung */
+}
+.advertisement {
+    display: flex; /* Kích hoạt Flexbox */
+    justify-content: space-around; /* Khoảng cách đều giữa các khối */
+    align-items: center; /* Canh giữa theo chiều dọc */
+    flex-wrap: wrap; /* Tự xuống dòng nếu không đủ không gian */
+    gap: 20px; /* Khoảng cách giữa các khối */
+}
+
+.product-info {
+    border: 1px solid #ddd; /* Thêm viền */
+    border-radius: 8px; /* Bo tròn góc */
+    padding: 10px; /* Khoảng cách bên trong */
+    background-color: #f9f9f9; /* Nền nhạt */
+    text-align: center; /* Canh giữa nội dung */
+    width: 45%; /* Đặt chiều rộng mỗi khối (50% trừ khoảng cách) */
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); /* Bóng nhẹ */
+}
+
+.product-image {
+    max-width: 100%; /* Đảm bảo ảnh không vượt quá kích thước khối */
+    height: auto; /* Giữ tỉ lệ ảnh */
+}
+
+.cta-button {
+    display: inline-block; /* Hiển thị nút theo dạng khối ngang */
+    margin-top: 10px; /* Khoảng cách trên */
+    padding: 10px 20px; /* Khoảng cách bên trong nút */
+    background-color: #4CAF50; /* Nút màu xanh lá */
+    color: #fff; /* Màu chữ trắng */
+    text-decoration: none; /* Xóa gạch chân */
+    border-radius: 5px; /* Bo tròn nút */
+    transition: background-color 0.3s ease; /* Hiệu ứng mượt khi hover */
+}
+
+.cta-button:hover {
+    background-color: #45a049; /* Màu nút khi hover */
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background-color: #004d99;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #004d99;
+    border-bottom: 2px solid #004d99;
+    padding-bottom: 5px;
+}
+
+.product {
+    margin-bottom: 20px;
+}
+
+a {
+    color: #00998f;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
